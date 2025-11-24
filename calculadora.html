@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="calculadora.css" type="text/css">
+</head>
+<body>
+
+  <form id="calculadora">
+    <div class="visor">
+      <input type="text" id="res" name="res" class="visor_input" disabled>
+    </div>
+
+    <div class="calc_linhas">
+      <button type="button" class="calc_botao_fun">mrc</button>
+      <button type="button" class="calc_botao_fun">m-</button>
+      <button type="button" class="calc_botao_fun">m+</button>
+      <button type="button" class="calc_botao_op" onclick="adicionar('-')">-</button>
+    </div>
+
+    <div class="calc_linhas">
+      <button type="button" class="calc_botao" onclick="adicionar('7')">7</button>
+      <button type="button" class="calc_botao" onclick="adicionar('8')">8</button>
+      <button type="button" class="calc_botao" onclick="adicionar('9')">9</button>
+      <button type="button" class="calc_botao_op" onclick="adicionar('*')">x</button>
+    </div>
+
+    <div class="calc_linhas">
+      <button type="button" class="calc_botao" onclick="adicionar('4')">4</button>
+      <button type="button" class="calc_botao" onclick="adicionar('5')">5</button>
+      <button type="button" class="calc_botao" onclick="adicionar('6')">6</button>
+      <button type="button" class="calc_botao_op" onclick="adicionar('/')">÷</button>
+    </div>
+
+    <div class="calc_linhas">
+      <button type="button" class="calc_botao" onclick="adicionar('1')">1</button>
+      <button type="button" class="calc_botao" onclick="adicionar('2')">2</button>
+      <button type="button" class="calc_botao" onclick="adicionar('3')">3</button>
+      <button type="button" class="calc_botao_op" onclick="adicionar('+')">+</button>
+    </div>
+
+    <div class="calc_linhas">
+      <button type="button" class="calc_botao" onclick="adicionar('0')">0</button>
+      <button type="button" class="calc_botao" onclick="adicionar('.')">.</button>
+      <button type="button" class="calc_botao" onclick="limpar()">C</button>
+      <button type="button" class="calc_botao_res" onclick="calcular()">=</button>
+    </div>
+  </form>
+
+  <script src="calculadora.js"></script>
+</body>
+</html>
